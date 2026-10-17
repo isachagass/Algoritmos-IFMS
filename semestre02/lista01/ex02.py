@@ -1,7 +1,7 @@
 def deslocar(lista, n):
     # nova_lista = []
     for i in range(n):
-        lista.insert(i, lista[-1])
+        lista.insert(0, lista[-1])
         lista.pop()
     return lista
 
