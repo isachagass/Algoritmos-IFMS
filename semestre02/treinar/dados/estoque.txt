@@ -1,0 +1,4 @@
+Teclado;15;120.00
+Mouse;4;65.50
+Monitor;2;890.00
+Cabo HDMI;25;35.00

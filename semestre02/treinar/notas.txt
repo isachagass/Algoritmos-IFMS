@@ -1,0 +1,6 @@
+nome;media
+Ana;8.5
+Bruno;5.0
+Carla;9.2
+Diego;6.8
+Elena;7.0

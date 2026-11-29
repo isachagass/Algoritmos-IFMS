@@ -1,0 +1,9 @@
+{
+    "faturamento_total": 10651.5,
+    "total_vendedor": {
+        "Carlos": 2050.5,
+        "Mariana": 4500.25,
+        "Ana": 4100.75
+    },
+    "campea_vendas": "Mariana"
+}
