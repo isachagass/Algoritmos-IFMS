@@ -1,0 +1,4 @@
+101;Entendendo Algoritmos;1
+102;Python Fluente;1
+103;Codigo Limpo;0
+104;Arquitetura Limpa;2
